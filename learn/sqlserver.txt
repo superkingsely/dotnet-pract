@@ -65,3 +65,20 @@ In your `appsettings.json` of your WebApi project, connection string will look l
 ---
 
 👉 Do you want me to show you how to also create a **test database and table** immediately after setup so you can confirm it’s working?
+
+####################################################
+✅ This way, clean architecture is preserved:
+
+Core → just models/contracts.
+
+Infrastructure → data access, EF Core, DbContext.
+
+Web → controllers, APIs, references Infrastructure.
+######################################################
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer
+dotnet add package Microsoft.EntityFrameworkCore.Tools
+dotnet add package Microsoft.EntityFrameworkCore.Design
+
+dotnet remove package Microsoft.EntityFrameworkCore.SqlServer
+dotnet remove package Microsoft.EntityFrameworkCore.Tools
+dotnet remove package Microsoft.EntityFrameworkCore.Design

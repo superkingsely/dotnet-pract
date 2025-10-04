@@ -1,2 +1,5 @@
 $ dotnet new install Clean.Architecture.Solution.Template
 $ dotnet new ca-sln -n MyApp
+
+cd src/MyApp.WebUI
+dotnet run
