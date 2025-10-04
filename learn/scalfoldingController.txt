@@ -5,5 +5,8 @@ $ dotnet add package Microsoft.EntityFrameworkCore.Tools
 if u are going to add db context
 $dotnet add package Microsoft.EntityFrameworkCore.SqlServer
 
+
+more set up before the code below?
+
 $ dotnet aspnet-codegenerator controller -name ProductsController -async -api -m Product -dc ApplicationDbContext -outDir Controllers
 
