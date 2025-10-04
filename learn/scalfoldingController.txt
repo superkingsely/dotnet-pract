@@ -1,0 +1,9 @@
+$ dotnet tool install --global dotnet-aspnet-codegenerator
+$ dotnet add package Microsoft.VisualStudio.Web.CodeGeneration.Design
+$ dotnet add package Microsoft.EntityFrameworkCore.Design
+$ dotnet add package Microsoft.EntityFrameworkCore.Tools
+if u are going to add db context
+$dotnet add package Microsoft.EntityFrameworkCore.SqlServer
+
+$ dotnet aspnet-codegenerator controller -name ProductsController -async -api -m Product -dc ApplicationDbContext -outDir Controllers
+
